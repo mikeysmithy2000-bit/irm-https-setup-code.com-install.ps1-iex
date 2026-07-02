@@ -1,0 +1,13 @@
+# Never commit secrets
+.env
+*.key
+
+# Generated media (regenerate with scripts/generate.py)
+out/images/*.png
+out/videos/*.mp4
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
