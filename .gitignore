@@ -11,3 +11,12 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Node / Remotion
+node_modules/
+.remotion/
+out/*.mp4
+out/*.png
+out/video.mp4
+npm-debug.log*
+yarn-error.log*
