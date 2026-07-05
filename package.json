@@ -1,0 +1,28 @@
+{
+  "name": "tiktok-video-builder",
+  "version": "1.0.0",
+  "description": "Data-driven Remotion template for TikTok-native 9:16 listicle videos. Re-render endless variations from a props JSON file, no code edits.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio",
+    "render": "remotion render Video out/video.mp4 --codec=h264 --crf=18 --props=./props.example.json",
+    "upgrade": "remotion upgrade",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.290",
+    "@remotion/google-fonts": "4.0.290",
+    "@remotion/media-utils": "4.0.290",
+    "@remotion/zod-types": "4.0.290",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.290",
+    "zod": "3.22.3"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "typescript": "5.5.4"
+  }
+}

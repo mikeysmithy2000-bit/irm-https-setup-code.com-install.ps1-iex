@@ -1,0 +1,50 @@
+{
+  "durationSeconds": 60,
+  "showSafeZones": false,
+  "palette": {
+    "background": "#0B0B0F",
+    "accent": "#FF2D78",
+    "accentText": "#FFFFFF",
+    "text": "#FFFFFF",
+    "muted": "#9A93A6"
+  },
+  "handle": "@moneyreset",
+  "hook": {
+    "kicker": "STEAL THIS",
+    "line": "5 money habits broke people love"
+  },
+  "items": [
+    {
+      "title": "Waiting to “afford” investing",
+      "subtitle": "You invest to afford things — not the other way round."
+    },
+    {
+      "title": "Treating payday like a party",
+      "subtitle": "The rich pay themselves first. You pay everyone else."
+    },
+    {
+      "title": "Buying to look rich",
+      "subtitle": "Looking rich and being rich are opposite budgets."
+    },
+    {
+      "title": "One income, zero backups",
+      "subtitle": "One paycheck away from panic is not a plan."
+    },
+    {
+      "title": "“I'll start next month”",
+      "subtitle": "Next month has been broke for years."
+    }
+  ],
+  "cta": {
+    "line": "Comment “PLAN” for the free money map",
+    "sub": "Follow so it actually reaches you →"
+  },
+  "music": {
+    "src": "",
+    "volume": 0.15
+  },
+  "caption": {
+    "enabled": false,
+    "words": []
+  }
+}

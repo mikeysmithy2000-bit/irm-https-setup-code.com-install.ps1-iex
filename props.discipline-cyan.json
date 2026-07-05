@@ -1,0 +1,57 @@
+{
+  "durationSeconds": 45,
+  "showSafeZones": false,
+  "palette": {
+    "background": "#07131A",
+    "accent": "#00E5FF",
+    "accentText": "#04121A",
+    "text": "#F2FBFF",
+    "muted": "#6E93A2"
+  },
+  "handle": "@dailyreps",
+  "hook": {
+    "kicker": "READ THIS",
+    "line": "5 lies that keep you lazy"
+  },
+  "items": [
+    {
+      "title": "“I work better under pressure”",
+      "subtitle": "You work at all under pressure. Different thing."
+    },
+    {
+      "title": "“I need motivation first”",
+      "subtitle": "Motivation follows action. It never leads."
+    },
+    {
+      "title": "“I'll do it when I'm free”",
+      "subtitle": "Free time is built, never found."
+    },
+    {
+      "title": "“I'm just tired”",
+      "subtitle": "You're not tired. You're avoiding. Big difference."
+    },
+    {
+      "title": "“Tomorrow's the day”",
+      "subtitle": "Tomorrow has your whole to-do list already."
+    }
+  ],
+  "cta": {
+    "line": "Comment “REP” for the 7-day reset",
+    "sub": "Follow so day 1 finds you →"
+  },
+  "music": {
+    "src": "",
+    "volume": 0.15
+  },
+  "caption": {
+    "enabled": true,
+    "words": [
+      { "text": "5", "startFrame": 2, "endFrame": 16 },
+      { "text": "lies", "startFrame": 16, "endFrame": 32 },
+      { "text": "that", "startFrame": 32, "endFrame": 44 },
+      { "text": "keep", "startFrame": 44, "endFrame": 58 },
+      { "text": "you", "startFrame": 58, "endFrame": 70 },
+      { "text": "LAZY", "startFrame": 70, "endFrame": 95 }
+    ]
+  }
+}
