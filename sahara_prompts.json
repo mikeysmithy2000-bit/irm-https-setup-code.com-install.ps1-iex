@@ -1,0 +1,112 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "description": "Intro — the skeleton hero stands atop a towering dune looking epic.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, cinematic wide low-angle hero shot of a human skeleton standing triumphantly on the crest of a massive golden Sahara sand dune. The skeleton wears a traditional red-and-white checkered Arabic shemagh headscarf and dark black sunglasses reflecting the sun. Bright midday desert daylight, warm golden hour rim light catching the bone texture and the fabric weave of the scarf. Endless rolling dunes recede into a hazy horizon behind. Sharp bone detail, individually rendered sand grains, subtle heat shimmer, volumetric sunlight, epic scale, shallow foreground focus, 8k detailed textures, photorealistic cinematic color grade, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "Slow cinematic push-in and gentle crane-up toward the skeleton as it stands motionless and heroic on the dune. Loose ends of the red-and-white shemagh flutter and ripple in a steady desert wind, fine sand streams blow off the razor-sharp dune crest and drift across frame. Faint heat haze wobbles the distant horizon. The skeleton slowly turns its skull a few degrees toward the light. Confident, epic pacing, subtle handheld micro-shake, warm sunlight flaring at the lens edge."
+    },
+    {
+      "scene_id": 2,
+      "description": "Level 1 — the skeleton vacuums a narrow strip of sand with a Dyson stick vacuum.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, medium three-quarter shot of the skeleton character (red-and-white checkered shemagh headscarf, dark black sunglasses) leaning forward and pushing a modern blue-and-purple cordless Dyson stick vacuum cleaner across the desert floor. A single thin cleared strip of darker compacted ground trails behind the vacuum, contrasting against the endless untouched golden dunes surrounding it. Bright harsh Sahara daylight, hard shadows, glossy plastic reflections on the vacuum, crisp bone and fabric texture, comedic absurd scale contrast, photorealistic, cinematic composition, detailed sand grains, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "The skeleton walks forward slowly, arms working the Dyson vacuum back and forth as the LED-lit nozzle glides over the sand. A visible narrow clean strip forms in real time behind it while loose grains get sucked up near the nozzle head with tiny swirling dust puffs. The shemagh tails sway with the motion. Camera tracks alongside in a smooth lateral dolly, keeping pace. Bright flat daylight, light dust kicked up around the feet, deadpan comedic rhythm."
+    },
+    {
+      "scene_id": 3,
+      "description": "Level 1 wide — the impossible scale of the endless desert.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, extreme cinematic wide establishing shot of the vast endless Sahara Desert, wave after wave of colossal golden sand dunes stretching to a distant curved horizon under a clear pale-blue sky. The tiny skeleton figure with its Dyson vacuum is a nearly invisible speck at the bottom of frame, dwarfed by the overwhelming immensity of the sand. Dramatic sculpted dune ridgelines, long soft shadows, atmospheric depth haze, epic sense of futility and scale, photorealistic textures, volumetric light, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "Slow majestic aerial pull-back and rise, the camera drifting upward and backward to reveal more and more endless dunes, making the tiny skeleton speck shrink further into insignificance. Thin ribbons of windblown sand snake across the dune crests. Gentle atmospheric haze shifts on the horizon. Very slow, awe-inspiring, meditative camera glide emphasizing impossible scale."
+    },
+    {
+      "scene_id": 4,
+      "description": "Level 2 — thousands of robed diggers with shovels and wheelbarrows, skeleton watching.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, epic wide shot of a massive crowd of thousands of people in simple beige and earth-toned robes spread across the dunes, digging sand with shovels and loading it into rusty metal wheelbarrows. In the sharp foreground, the skeleton (red-and-white checkered shemagh, dark black sunglasses) stands with arms crossed, calmly overseeing the chaos. Dust clouds rise over the labor force, deep hard midday shadows, huge crowd density receding into haze, cinematic epic composition, photorealistic skin and fabric and bone textures, detailed sand, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "The enormous crowd is in constant motion — thousands of arms shoveling, wheelbarrows being pushed in lines, dust rising in drifting clouds over the workers. In the foreground the skeleton stands still, then slowly turns its skull to survey the scene, shemagh fluttering. Camera performs a slow parallax lateral move revealing the sheer depth of the crowd. Busy, overwhelming energy behind a calm still foreground, warm dusty light."
+    },
+    {
+      "scene_id": 5,
+      "description": "Level 2 close-up — an old bearded man fights the heat with a water bottle.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, intimate close-up portrait of a weathered old bearded man with deep sun-cracked skin and a grey beard, wearing a dusty robe in the desert. He tilts a clear plastic water bottle over his head, water splashing down his face and beard, eyes squeezed shut against the brutal heat. Golden Sahara dunes blurred in the background with shimmering heat haze. Beads of water and sweat catch the harsh sunlight, extreme skin pore and hair detail, dramatic cinematic lighting, shallow depth of field, photorealistic, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "Dynamic close-up: the old man squeezes the plastic bottle and pours water over his head, individual droplets streaming and flying off his beard in slow-motion sparkle, then he snaps the bottle to his mouth and drinks frantically, throat working, gasping against the heat. Sweat glistens, heat haze warps the background. Slight handheld shake, visceral and desperate energy, bright blinding daylight."
+    },
+    {
+      "scene_id": 6,
+      "description": "Level 3 — yellow excavators and dump trucks, skeleton relaxing in a lawn chair.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, cinematic wide shot of a long line of yellow heavy excavators and dump trucks digging into and hauling away golden sand dunes, engines belching faint exhaust. In the foreground, the skeleton (red-and-white checkered shemagh, dark black sunglasses) lounges casually in a cheap white plastic lawn chair, one bony leg crossed over the other, watching the machinery work. Bright industrial desert daylight, dust plumes, gritty realistic machinery detail with scratches and mud, deep depth of field, photorealistic textures, epic scale, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "The excavator arms swing and scoop sand, dumping loads into waiting trucks that slowly roll forward in sequence, kicking up dust trails. In the foreground the skeleton sits relaxed in the white plastic chair, casually tilting its skull to follow a passing truck, shemagh fluttering lightly. Camera holds a slow gentle push-in past the skeleton toward the machinery. Busy industrial motion, warm dusty haze, deadpan comedic contrast."
+    },
+    {
+      "scene_id": 7,
+      "description": "Level 3 alternate — close-up of machinery churning through deep sand.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, dramatic low close-up of massive yellow excavator tracks and giant knobby dump-truck tires churning and grinding through deep loose golden desert sand. Chunks and cascades of sand spill off the metal treads, caked dust and scratches on the worn machinery, individual sand grains and clods flying. Harsh directional sunlight raking across the metal, deep shadows in the tread grooves, gritty photorealistic textures, shallow depth of field, cinematic industrial detail, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "Extreme close-up as the heavy tracks rotate and bite into the sand, sand pouring and cascading off the treads in slow-motion clumps, tires spinning and spraying grains toward the lens. Dust billows around the churning metal. Camera holds low and tight with a subtle shake from the machinery's weight and vibration. Powerful, gritty, mechanical intensity, hard sunlight glinting off metal."
+    },
+    {
+      "scene_id": 8,
+      "description": "Level 4 — endless line of giant haul trucks through a deep desert canyon.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, epic cinematic shot of an endless perfectly straight line of colossal yellow mining haul trucks driving in single file through a deep man-made canyon carved into the desert, each truck bed heaped with mounds of golden sand. Towering sheer sand walls rise on both sides, the convoy vanishing into hazy distance at a vanishing point. Bright daylight from above casting the canyon floor in shadow, monumental industrial scale, gritty realistic truck detail, dust haze, photorealistic, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "The immense convoy of haul trucks rolls slowly and steadily forward through the canyon, sand spilling and trickling off the overloaded truck beds. Dust drifts up the canyon walls. Camera glides forward down the center of the convoy in a smooth tracking move, or slowly cranes up to reveal the endless line stretching to the horizon. Monumental, rumbling, relentless industrial motion, warm dusty atmosphere."
+    },
+    {
+      "scene_id": 9,
+      "description": "Level 4 detail — high-angle looking down into the mining trench.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, dramatic high-angle top-down view looking straight down into a deep excavated trench of the sand-mining operation, tiny yellow haul trucks and excavators crawling like insects along the terraced canyon floor far below. Concentric excavation terraces spiral down into golden depths, long shadows revealing the immense depth. Bird's-eye scale, atmospheric dust haze pooling in the pit, photorealistic textures, cinematic epic composition, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "Slow aerial descent, the camera dropping straight down into the trench as the miniature trucks crawl along the terraces below and dust drifts across the pit. Subtle rotation of the frame adds a vertiginous spiral feel. Sand trickles down the terrace walls. Vertigo-inducing, awe-scale motion, hazy warm light filtering into the depths."
+    },
+    {
+      "scene_id": 10,
+      "description": "Level 5 — fleet of heavy-lift helicopters airlifting leaking sand containers.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, epic wide shot of a fleet of giant military heavy-lift helicopters flying in formation over the golden dunes, each helicopter carrying a massive slung cargo container underneath that actively leaks and pours streams of golden sand into the air below. Rotor downwash whips up sand clouds off the dunes. Dramatic backlit sky, silhouetted rotors, streaming sand trails catching the sun, gritty realistic military hardware detail, cinematic scale, photorealistic, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "The helicopter fleet advances across frame, rotor blades spinning in a blur, slung containers swaying as continuous streams of golden sand pour and trail from their seams, drifting and dispersing in the rotor wash. Downdraft whips sand off the dunes below. Camera tracks alongside the formation in a fast steady aerial move. Thunderous, powerful, chaotic sand-in-air motion, dramatic backlight and lens flare."
+    },
+    {
+      "scene_id": 11,
+      "description": "Level 5 cockpit — skeleton pilot's POV over the helicopter fleet.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, first-person interior view from inside a military helicopter cockpit, looking out through the windshield over the fleet of heavy-lift helicopters flying ahead over the dunes with sand pouring from their containers. In the foreground, the skeleton pilot's bony hands (with a red-and-white checkered shemagh sleeve edge visible) grip the flight controls and cyclic stick. Glowing analog and digital cockpit instruments, sun glare on the glass, reflections, shallow focus on the hands, photorealistic detail, cinematic, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "The cockpit sways and vibrates subtly with flight, the skeleton pilot's bony hands making small adjustments on the controls. Through the windshield the helicopter fleet ahead bobs and drifts, sand streaming from their slung containers. Instrument lights flicker and glow, sun glare sweeps across the glass. Immersive first-person flight motion, gentle turbulence shake, dramatic daylight."
+    },
+    {
+      "scene_id": 12,
+      "description": "Level 6 — city-sized industrial vacuum beside nuclear cooling towers devours dunes.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, colossal epic wide shot of a city-sized industrial upright vacuum cleaner towering over the desert, its enormous nozzle violently sucking up entire golden sand dunes. Directly beside it stand massive concrete nuclear power plant cooling towers billowing thick white steam into the sky, cables and pipes feeding the machine. Overwhelming scale contrast against tiny dunes, dramatic industrial-dystopian atmosphere, dust vortex at the nozzle, photorealistic gritty metal and concrete textures, cinematic, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "Entire dunes are lifted and funneled violently up into the giant vacuum nozzle in a churning column of sand, while thick white steam pours and billows from the nuclear cooling towers beside it. The machine trembles with power, pipes vibrating. Camera slowly cranes up the towering structure to reveal its full impossible scale. Overwhelming, violent suction motion, industrial rumble, hazy dust-filled air."
+    },
+    {
+      "scene_id": 13,
+      "description": "Level 6 detail — the vacuum nozzle spawns a violent sand vortex.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, dramatic close-up of the colossal industrial vacuum's massive intake nozzle as it swallows an entire dune, generating a violent spinning sandstorm vortex of golden sand spiraling up into the opening. Dense swirling sand walls, grains streaking in motion, the dune visibly collapsing and funneling upward. Backlit dust catching harsh sunlight, deep contrast, photorealistic granular detail, chaotic power, cinematic composition, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "A furious sandstorm vortex spins and tightens at the vacuum nozzle, sand spiraling upward faster and faster as the dune beneath visibly collapses inward and gets devoured. Grains streak in violent motion, dust walls churn. Camera holds tight with a strong shake from the force. Chaotic, hypnotic, violent spinning-sand physics, blinding backlit haze."
+    },
+    {
+      "scene_id": 14,
+      "description": "Level 7 — an artificial black hole in the sky pulls the desert upward.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, terrifying cinematic shot of a futuristic artificial black hole hovering ominously in the desert sky, a swirling dark sphere ringed with a glowing accretion disk of light. Below it, a massive tornado of golden sand is pulled violently upward off the dunes toward the singularity, bending toward the sky. Apocalyptic dramatic lighting, glowing rim, distorted space around the black hole, dust and debris spiraling upward, photorealistic, epic sci-fi scale, cinematic, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "The artificial black hole slowly rotates, its glowing accretion ring shimmering and warping the sky around it. A colossal sand tornado spins and stretches upward from the desert floor, sand and debris torn off the dunes and sucked spiraling toward the singularity. Gravitational lensing distorts the background. Camera slowly tilts up following the rising vortex. Terrifying, cosmic, overwhelming upward-pull motion, ominous glowing light."
+    },
+    {
+      "scene_id": 15,
+      "description": "Level 7 space view — orbital shot of the vortex engulfing North Africa.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, breathtaking cinematic orbital shot of Earth from space, showing a giant glowing black hole vortex hovering over and completely engulfing North Africa, pulling a swirling plume of golden Sahara sand up off the planet and out into space. Realistic curved Earth with atmosphere glow, deep starfield, the swirling vortex casting light across the continent, cloud swirls, photorealistic NASA-style planetary detail with an epic sci-fi catastrophe, cinematic, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "Slow majestic orbital drift around the Earth as the glowing vortex over North Africa spins, a vast plume of golden sand lifting off the continent and spiraling out into space toward the singularity. Clouds swirl into the vortex, the atmosphere shimmers. Twinkling stars, subtle planetary rotation. Vast, silent, awe-inspiring cosmic-scale motion, glowing dramatic light."
+    },
+    {
+      "scene_id": 16,
+      "description": "Level 7 ground zero — skeleton sits calmly beneath the cosmic vortex.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, cinematic low-angle shot of the skeleton (red-and-white checkered shemagh, dark black sunglasses) sitting calmly and unbothered in its cheap white plastic lawn chair on a barren, sand-stripped rocky landscape, legs crossed, tilting its skull upward to gaze at the enormous swirling cosmic black-hole vortex filling the sky above. The last streams of sand spiral upward around the horizon. Eerie glowing vortex light washing over the scene, dramatic apocalyptic atmosphere, photorealistic bone and fabric detail, epic scale contrast, cinematic, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "The skeleton sits perfectly still and serene in the white plastic chair, shemagh fluttering, slowly tilting its skull further back to watch the vortex. Overhead the cosmic black hole churns and glows, the final wisps of sand lifting off the barren ground and spiraling up into the sky. Vortex light pulses across the scene. Camera slowly pushes in low toward the skeleton. Calm, deadpan, surreal contrast against apocalyptic swirling motion above."
+    },
+    {
+      "scene_id": 17,
+      "description": "Outro — the skeleton rides a camel across a pristine dune toward camera.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, cinematic shot of the skeleton (red-and-white checkered shemagh, dark black sunglasses) riding a realistic camel across a pristine untouched golden sand dune, facing and looking directly at the camera. The restored, perfect wind-rippled dunes stretch out behind under warm late-afternoon light. Detailed camel fur and leather saddle, fluttering scarf, long soft shadows, golden hour glow, epic serene mood, photorealistic textures, cinematic composition, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "The camel strides slowly and rhythmically toward the camera across the dune, its body swaying with each step, the skeleton rider bobbing gently and keeping its sunglasses locked on the lens. The shemagh tails flutter in the breeze, fine sand blows off the dune crests behind. Camera slowly tracks backward to keep the pair framed. Warm golden light, serene triumphant pacing, subtle heat shimmer, cinematic outro feel."
+    },
+    {
+      "scene_id": 18,
+      "description": "Final frame — closing text overlay over a wide desert vista.",
+      "nano_banana_pro_image_prompt": "Hyper-realistic 3D render, serene cinematic wide shot of pristine restored golden Sahara sand dunes rolling to a soft hazy horizon under a warm late-afternoon sky, gentle wind ripples across the sand, long soft shadows. Clean minimalist bold white sans-serif text overlay centered on screen reading \"What should we remove next?\" with a subtle soft drop shadow for legibility. Uncluttered composition with negative space for the text, warm golden cinematic color grade, photorealistic detailed sand textures, atmospheric depth, 8k, aspect ratio 9:16.",
+      "kling_2_6_video_prompt": "A very slow gentle drift of the camera across the pristine dunes as fine sand blows softly across the crests and light shifts warmly. The white text \"What should we remove next?\" fades in smoothly and holds steady, crisp and legible over the moving desert behind it. Calm, inviting, open-ended closing motion, warm golden light, subtle atmospheric haze."
+    }
+  ]
+}
