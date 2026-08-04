@@ -1,48 +1,99 @@
-# Holographic Wireframe — 10 images + 10 videos (Fal.ai)
+# History Hook — script writing tool for a history education YouTube channel
 
-Generates, from `prompts.json`:
+Turns a topic into a **retention-engineered script**: five distinct hook options,
+then a full narration script built around a chain of open loops so viewers stay
+to the end — not just past the first 15 seconds.
 
-- **10 images** with **`fal-ai/nano-banana-pro`** — `2K`, aspect ratio `9:16`.
-- **10 image-to-video clips** with **`fal-ai/kling-video/v2.6/pro/image-to-video`**
-  — `5` seconds each; the `9:16` aspect ratio is inherited from the 9:16 source image.
+The whole design is about one thing: **keeping viewers engaged throughout the
+whole video**, not only hooking the click. It does that by
 
-Each image feeds the corresponding Kling clip, matching the prompt pairs.
+- opening with a real hook (a mystery, a myth-buster, a cliffhanger moment) —
+  never a channel intro or a definition,
+- planting a **chain of open loops** and paying each one off later,
+- adding a **re-hook** around the middle to bridge mid-video drop-off,
+- forcing **historical accuracy** — uncertain or legendary claims get flagged
+  `[VERIFY: ...]` instead of invented,
+- writing in a real educational-YouTube voice (no AI-slop phrasing), with a
+  natural like/subscribe line placed at a payoff, not tacked on the end.
 
-## Why the assets aren't already in this repo
-
-This branch was produced in a sandbox whose **egress policy blocks all Fal.ai hosts**
-(`fal.run`, `queue.fal.run`, `fal.media` all return `403` on connect), so the jobs
-could not be submitted there. Run the script below from any machine with normal
-internet access and it will produce all 20 files.
-
-## Run it
+## Install
 
 ```bash
 pip install -r requirements.txt
 
-# Use a key from https://fal.ai/dashboard/keys  (format: "<id>:<secret>")
-export FAL_KEY="your_key_id:your_key_secret"
-
-python scripts/generate.py            # all 10 pairs
-python scripts/generate.py --only 1 2 # just prompts 1 and 2
-python scripts/generate.py --images-only
+# Authenticate (either one):
+export ANTHROPIC_API_KEY="sk-ant-..."
+# ...or, if you use the Anthropic CLI:
+ant auth login
 ```
 
-Output lands in `out/images/image_01.png … image_10.png` and
-`out/videos/video_01.mp4 … video_10.mp4`.
+## Run it
 
-## Settings (edit in `scripts/generate.py`)
+```bash
+# One topic, inline:
+python scripts/generate_script.py --topic "The fall of Constantinople, 1453"
 
-| What            | Value                                  |
-|-----------------|----------------------------------------|
-| Image model     | `fal-ai/nano-banana-pro`               |
-| Image size      | `resolution="2K"`, `aspect_ratio="9:16"` |
-| Video model     | `fal-ai/kling-video/v2.6/pro/image-to-video` |
-| Video length    | `duration="5"` (seconds)               |
-| Video aspect    | inherited from the 9:16 image          |
+# With more control:
+python scripts/generate_script.py \
+    --topic "The fall of Constantinople, 1453" \
+    --angle "the giant cannon that ended the Middle Ages" \
+    --minutes 12 --audience general --tone cinematic
+
+# Just brainstorm hooks + titles (fast and cheap):
+python scripts/generate_script.py --topic "Pompeii" --hooks-only
+
+# Batch from a JSON file:
+python scripts/generate_script.py --config topics.json
+```
+
+Output lands in `out/scripts/<slug>.md`.
+
+## What you get
+
+Each script is written as ready-to-read narration in this order:
+
+1. **Title options** — optimized for curiosity + clarity.
+2. **Hook Options** — exactly 5, each using a different proven formula (Cold
+   Open, Myth-Buster, Provocative Question, Stakes First, Impossible Detail),
+   with a recommendation.
+3. **Open-Loop Map** — the retention spine: every question the script opens and
+   where it pays off.
+4. **Script** — full narration in labeled beats (`[COLD OPEN]`, `[CONTEXT]`,
+   rising-action beats, `[RE-HOOK]`, `[CLIMAX]`, `[PAYOFF]`, `[CTA + OUTRO]`)
+   with light b-roll cues.
+5. **Retention Notes** — where drop-off risk is highest and how each spot is
+   bridged.
+
+## Options
+
+| Flag | Meaning | Default |
+|------|---------|---------|
+| `--topic` | The history topic to script | — |
+| `--angle` | Specific story/thread to center on | model picks the strongest |
+| `--minutes` | Target length (≈150 spoken words/min) | `10` |
+| `--audience` | e.g. general, students, enthusiasts | `general` |
+| `--tone` | e.g. cinematic, wry, urgent, contemplative | `cinematic` |
+| `--hooks-only` | Only titles + hooks | off |
+| `--config` | JSON file with one or many topic objects | — |
+| `--model` | Model ID | `claude-opus-5` |
+
+`topics.json` shows the batch format — an array of `{topic, angle, minutes,
+audience, tone}` objects.
+
+## The hook toolkit
+
+The five hook formulas the tool draws from live in `scripts/generate_script.py`
+(`HOOK_FORMULAS`) — each with what to do, why it holds attention, and an example
+shape. They're also printed as a fill-in worksheet if you run offline.
+
+## No credentials? It still helps
+
+If the tool can't reach the API, it writes an **offline brief** to the same
+output path: the exact prompt it would have sent plus the hook worksheet, ready
+to paste into any capable model or work through by hand.
 
 ## Security note
 
-`FAL_KEY` is read **only** from the environment and is never written to the repo
-(`.gitignore` also excludes `.env`/`*.key`). If a key was ever pasted into a chat
-or log, rotate it in the Fal dashboard.
+Your API key is read only from the environment (or an `ant` login profile) and
+is never written to the repo (`.gitignore` also excludes `.env` / `*.key`). If a
+key was ever pasted into a chat or log, rotate it.
