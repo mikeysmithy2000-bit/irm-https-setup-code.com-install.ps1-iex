@@ -2,9 +2,8 @@
 .env
 *.key
 
-# Generated media (regenerate with scripts/generate.py)
-out/images/*.png
-out/videos/*.mp4
+# Generated scripts (regenerate with scripts/generate_script.py)
+out/scripts/*.md
 
 # Python
 __pycache__/
