@@ -75,14 +75,34 @@ The look a viewer should recognize in half a second, before they read a word:
 | Texture | Fine film grain, natural skin texture, no beauty filter |
 | Sound | Fluorescent hum, ice machine, wind, one distant truck |
 
-### Reusable style block
+### Reusable style blocks
 
-Append verbatim to every Soul V2 still prompt:
+Append one verbatim to every Soul V2 still prompt. The wardrobe, lens, grain and
+skin-texture clauses never change between them — only the light source does. That is what
+holds the series together across interior, exterior and blackout scenes.
+
+**INTERIOR** — default, the front office and back office:
 
 > Sodium-orange fluorescent overhead light with cyan and red neon spill from a window
 > behind her, deep shadows, dead beige laminate surfaces. She wears a faded burgundy
 > motel polo shirt with a small brass name tag. Shot on 35mm, shallow depth of field,
 > fine film grain, natural skin texture, no filter, no beauty retouching. Night interior.
+> 9:16 vertical.
+
+**EXTERIOR** — forecourt, vending alcove, room doors (EP 2, EP 10):
+
+> Sodium-orange walkway lights overhead with cyan and red neon spill from the motel
+> VACANCY sign, deep shadows, dark desert night beyond. She wears a faded burgundy motel
+> polo shirt with a small brass name tag. Shot on 35mm, shallow depth of field, fine film
+> grain, natural skin texture, no filter, no beauty retouching. Night exterior.
+> 9:16 vertical.
+
+**BLACKOUT** — power cut only (EP 7, shots 1 and 2):
+
+> Total darkness broken only by a single harsh phone torch, hard shadows, everything
+> beyond the beam falling to black. She wears a faded burgundy motel polo shirt with a
+> small brass name tag. Shot on 35mm, shallow depth of field, fine film grain, natural
+> skin texture, no filter, no beauty retouching. Night interior, power cut.
 > 9:16 vertical.
 
 ## 5. The ten episodes
